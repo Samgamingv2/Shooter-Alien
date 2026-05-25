@@ -1,4 +1,5 @@
 # Shooter-Alien
 It's game shooter Alien
 
-https://m.media-amazon.com/images/I/71+L0jKxldL._AC_UF894,1000_QL80_.jpg
+<img width="684" height="490" alt="Image20260525182255" src="https://github.com/user-attachments/assets/00cda4c1-404f-489b-b93b-530e89af775e" />
+
